@@ -2,8 +2,8 @@
 
 **Approved**: 2026-11-27 - user: "Aprovo o planejamento do PB-06. Implemente conforme o plano, preservando as funcionalidades anteriores, realizando os testes, a revisão independente e o commit correspondente. Continue com os demais PBs até o PB-21, seguindo a skill TLC Spec Lean."
 **Settled mid-build:** none
-**Review:** pendente
-**Fix pass:** pendente
+**Review:** sent at f0b25c6
+**Fix pass:** done - nenhuma alteração necessária; revisão não identificou falha funcional.
 
 ## Problem
 
