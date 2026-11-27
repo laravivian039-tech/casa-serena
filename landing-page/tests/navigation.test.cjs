@@ -11,7 +11,7 @@ test('cabeçalho apresenta marca de exemplo uma vez e navegação semântica', (
   assert.match(header, /<nav\b[^>]*aria-label="Navegação principal"/);
   const nav = header.match(/<nav\b[^>]*>([\s\S]*?)<\/nav>/)?.[1] || '';
   const links = [...nav.matchAll(/<a\s+href="([^"]+)">([^<]+)<\/a>/g)].map(m => [m[1], m[2]]);
-  assert.deepEqual(links, [['#hero-title', 'Início'], ['#products-title', 'Produtos']]);
+  assert.deepEqual(links, [['#hero-title', 'Início'], ['#products-title', 'Produtos'], ['#benefits-title', 'Diferenciais']]);
 });
 
 test('cada link leva ao título da seção correspondente', () => {
@@ -19,7 +19,9 @@ test('cada link leva ao título da seção correspondente', () => {
   const products = html.match(/<section class="products"[\s\S]*?<\/section>/)?.[0] || '';
   assert.match(hero, /<h1 id="hero-title">/);
   assert.match(products, /<h2 id="products-title">/);
-  for (const id of ['hero-title', 'products-title']) {
+  const benefits = html.match(/<section class="benefits"[\s\S]*?<\/section>/)?.[0] || '';
+  assert.match(benefits, /<h2 id="benefits-title">/);
+  for (const id of ['hero-title', 'products-title', 'benefits-title']) {
     assert.equal((html.match(new RegExp(`id="${id}"`, 'g')) || []).length, 1);
   }
 });
