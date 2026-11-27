@@ -2,8 +2,8 @@
 
 **Approved**: 2026-11-27 - user: "Aprovo o planejamento do PB-04."
 **Settled mid-build:** none
-**Review:** pendente
-**Fix pass:** pendente
+**Review:** sent at 1c67cc3
+**Fix pass:** done - teste conta todos os itens da lista para impedir que um quarto diferencial passe despercebido.
 
 ## Problem
 
