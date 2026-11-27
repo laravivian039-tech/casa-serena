@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skills": {
+    "tlc-spec-lean": {
+      "name": "tlc-spec-lean",
+      "source": "local",
+      "contentHash": "788382a643dcb946c6062764e7a5af73995aaf2724357b1c478fa494b1723262",
+      "installedAt": "2026-11-26T23:56:42.383Z",
+      "updatedAt": "2026-11-26T23:56:42.437Z",
+      "agents": [
+        "cursor",
+        "claude-code",
+        "windsurf"
+      ],
+      "method": "copy",
+      "global": false
+    }
+  }
+}

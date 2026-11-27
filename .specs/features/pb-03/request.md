@@ -1,0 +1,1 @@
+﻿$tlc-spec-lean leia o arquivo PRODUCT-BACKLOG.md e planeje a implementação do PB-03, considerando o PB-01 e o PB-02 já implementados e mantendo a identidade visual da loja Casa Serena. Não implemente ainda, aguarde minha aprovação do planejamento.
